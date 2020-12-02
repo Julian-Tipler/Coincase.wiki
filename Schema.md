@@ -16,3 +16,11 @@
 | coin_id     | string    | not null, indexed |
 | sale_price  | integer   | not null          |
 |             |           |                   |
+
+
+# Coins
+| column name | data type |  details |
+|:-----------:|:---------:|:--------:|
+| id          | integer   | not null |
+| name        | string    | not null |
+| price       | integer   | not null |
