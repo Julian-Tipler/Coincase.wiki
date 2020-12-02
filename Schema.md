@@ -16,6 +16,8 @@
 | user_id     | string    | not null, indexed |
 | coin_id     | string    | not null, indexed |
 | sale_price  | integer   | not null          |
+| quantity    | integer   | not null          |
+
 
 
 # Coins
