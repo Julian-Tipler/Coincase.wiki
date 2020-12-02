@@ -1,3 +1,4 @@
+# Users
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
 | id              | integer   | not null                  |
@@ -7,7 +8,7 @@
 |                 |           |                           |
 
 
-
+# Transactions
 | column name | data type |      details      |
 |:-----------:|:---------:|:-----------------:|
 | id          | integer   | not null          |
