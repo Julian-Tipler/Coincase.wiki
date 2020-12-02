@@ -5,7 +5,8 @@
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-|                 |           |                           |
+| portfolio_worth | integer   | not null, indexed, unique |
+
 
 
 # Transactions
@@ -15,7 +16,6 @@
 | user_id     | string    | not null, indexed |
 | coin_id     | string    | not null, indexed |
 | sale_price  | integer   | not null          |
-|             |           |                   |
 
 
 # Coins
@@ -24,3 +24,6 @@
 | id          | integer   | not null |
 | name        | string    | not null |
 | price       | integer   | not null |
+
+
+
