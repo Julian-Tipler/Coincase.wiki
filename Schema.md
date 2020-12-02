@@ -1,7 +1,17 @@
-|   column name   | data type |  details |
-|:---------------:|:---------:|:--------:|
-| id              | integer   | not null |
-| username        | string    | not null |
-| password_digest | string    | not null |
-| session_token   | string    | not null |
-|                 |           |          |
+|   column name   | data type |          details          |
+|:---------------:|:---------:|:-------------------------:|
+| id              | integer   | not null                  |
+| username        | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+|                 |           |                           |
+
+
+
+| column name | data type |      details      |
+|:-----------:|:---------:|:-----------------:|
+| id          | integer   | not null          |
+| user_id     | string    | not null, indexed |
+| coin_id     | string    | not null, indexed |
+| sale_price  | integer   | not null          |
+|             |           |                   |
