@@ -5,7 +5,8 @@
 | username        | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| portfolio_worth | integer   | not null, indexed, unique |
+| current_portfolio_balance | integer   | not null        |
+| cash            | integer   | not null |
 
 
 
@@ -24,6 +25,16 @@
 | column name | data type |  details |
 |:-----------:|:---------:|:--------:|
 | id          | integer   | not null |
+| symbol      | integer   | not null |
 | name        | string    | not null |
 | price       | integer   | not null |
+
+
+# Portfolio_slices
+| id          | integer   | not null |
+| user_id     | integer   | not null |
+| portfolio_balance   | integer   | not null |
+| date_time   | datetime  | not null, indexed |
+
+
 
