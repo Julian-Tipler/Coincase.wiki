@@ -30,11 +30,13 @@
 | price       | integer   | not null |
 
 
-# Portfolio_slices
-| id          | integer   | not null |
-| user_id     | integer   | not null |
-| portfolio_balance   | integer   | not null |
-| date_time   | datetime  | not null, indexed |
+# Portfolio Slices
+| column name | data type |  details          |
+|:-----------:|:---------:|:--------:         |
+| id          | integer   | not null          |
+| user_id     | integer   | not null          |
+| portfolio_balance| integer| not null        |
+| date_time   | datetime  |not null, indexed  |
 
 
 
