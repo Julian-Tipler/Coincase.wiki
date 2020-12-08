@@ -26,7 +26,6 @@
 | id          | integer   | not null |
 | symbol      | integer   | not null |
 | name        | string    | not null |
-| price       | integer   | not null |
 
 
 # Portfolio Slices
