@@ -1,19 +1,10 @@
 * /
 ** Splash
 /login
-SessionForm
+ SessionForm
 /signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
+ SessionForm
 /users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+ HomePage
+/coins/:coinId
+ BuySellPage
