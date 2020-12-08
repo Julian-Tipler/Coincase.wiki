@@ -4,7 +4,7 @@ HTML
 API Endpoints
 
 Users
-* GET /api/user
+* GET /api/user/:user_id - show - retrieves the user's auth data
 * POST /api/users - sign up - signs up a new user
 
 Session
