@@ -28,13 +28,3 @@
 | name        | string    | not null |
 
 
-# Portfolio Slices
-| column name | data type |  details          |
-|:-----------:|:---------:|:--------:         |
-| id          | integer   | not null          |
-| user_id     | integer   | not null          |
-| portfolio_balance| integer| not null        |
-| date_time   | datetime  |not null, indexed  |
-
-
-
