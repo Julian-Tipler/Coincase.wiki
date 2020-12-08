@@ -5,13 +5,11 @@
             1: {
                 id: 1,
                 username: 'Julian44',
-                passwordDigest: 'all30349e90gjd09gj039',
                 cash: 10000000
             },
             2: {
                 id: 2,
                 username: 'Bradley66',
-                passwordDigest: '0dsd09sd0f9f09s9d0fs9',
                 cash: 450000
             }
         },
