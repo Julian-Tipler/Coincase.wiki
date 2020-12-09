@@ -4,6 +4,8 @@
  SessionForm
 /signup
  SessionForm
+/demoUser
+ ???
 /users/:userId
  HomePage
 /coins/:coinId
