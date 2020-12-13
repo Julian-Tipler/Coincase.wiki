@@ -15,8 +15,9 @@
 | id          | integer   | not null          |
 | user_id     | string    | not null, indexed |
 | coin_id     | string    | not null, indexed |
-| sale_price  | integer   | not null          |
+| price  | integer   | not null          |
 | quantity    | integer   | not null          |
+| order_type    | integer   | not null          |
 
 
 
