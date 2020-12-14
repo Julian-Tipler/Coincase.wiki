@@ -8,7 +8,7 @@
 ### 5. Watchlist
 * User can view the top 6 trending coins and their daily performance. Approximate time of completion: 2 days
 ### 6. Coin Index page
-* User can search up a coin of their choice and go to that coin's page. Approximate time of completion: 1 day
+* User can search up a coin of their choice and go to that coin's page, where a historical chart of that coin is shown. Approximate time of completion: 1 day
 ### 7. Coin Exchange
 * On a coin's page, the user can exchange money for coins (and coins for money). Approximate time of completion: 3 days
 ### 8. Bonus 
