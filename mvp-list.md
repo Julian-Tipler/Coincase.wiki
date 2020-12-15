@@ -1,5 +1,5 @@
 ### 1. Hosting on Heroku
-### 2. New account creation, login, and guest/demo login. Approximate time of completion: 2 days
+### 2. New account creation, login, and guest/demo login. 
 * Users can sign up, sign in, and sign out
 * Users can also choose to use the guest/demo login which takes them to a sample user's account
 ### 3. A production README
