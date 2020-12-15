@@ -1,12 +1,12 @@
-* /
-** Splash
+/
+ WelcomeContainer
 /login
- SessionForm
+ LoginFormContainer
 /signup
- SessionForm
-/demoUser
- ???
-/users/:userId
- HomePage
-/coins/:coinId
- BuySellPage
+ SignUpFormContainer
+/users
+ HomeContainer
+/portfolio
+ PortfolioContainer
+/show/:id
+ ShowContainer
