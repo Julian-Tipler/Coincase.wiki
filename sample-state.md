@@ -1,4 +1,5 @@
 # Sample State
+```javascript
 {
 	entities: {
 	    users: {
@@ -56,3 +57,4 @@
 		postErrors: []
 	}
 }
+```
