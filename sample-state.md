@@ -17,7 +17,6 @@
         transactions: {
             1: {
                 id: 1,
-                user_id: 8,
                 coin_id: 1,
                 sale_price: 1700000,
                 quantity: 5
